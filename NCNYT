@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngày Chủ Nhật Yêu Thương - Tô Thái Hoà</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(180deg, #1a4f9c, #3b8ef3);
+      color: white;
+      overflow-x: hidden;
+    }
+    nav {
+      background-color: rgba(0, 32, 96, 0.9);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+    nav .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #fff;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: #ffd700;
+    }
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: rgba(0, 0, 0, 0.25);
+    }
+    header h1 {
+      font-size: 3.2rem;
+      margin: 0;
+      color: #fff;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      margin-bottom: 30px;
+    }
+    h2 { text-align:center; color:#fff; margin-bottom: 20px; }
+
+    .slideshow-container {
+      position: relative;
+      max-width: 700px;
+      margin: 40px auto;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+    }
+    .slides {
+      position: absolute;
+      width: 100%;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+    }
+    .slides.active {
+      opacity: 1;
+      position: relative;
+    }
+    .prev, .next {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      width: auto;
+      padding: 10px;
+      margin-top: -22px;
+      color: white;
+      font-weight: bold;
+      font-size: 22px;
+      border-radius: 50%;
+      user-select: none;
+      background-color: rgba(0,0,0,0.4);
+      transition: 0.3s;
+    }
+    .next { right: 10px; }
+    .prev { left: 10px; }
+    .prev:hover, .next:hover {
+      background-color: rgba(0,0,0,0.8);
+    }
+    iframe {
+      display: block;
+      margin: 0 auto;
+      border-radius: 10px;
+      border: none;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">💙 Ngày Chủ Nhật Yêu Thương</div>
+    <ul>
+      <li><a href="#home">Trang chủ</a></li>
+      <li><a href="#about">Về chương trình</a></li>
+      <li><a href="#photos">Hình ảnh</a></li>
+      <li><a href="#videos">Video</a></li>
+      <li><a href="#register">Đăng ký</a></li>
+      <li><a href="#contact">Liên hệ</a></li>
+    </ul>
+  </nav>
+
+  <header id="home">
+    <h1>Ngày Chủ Nhật Yêu Thương</h1>
+    <p>Chương trình thiện nguyện giáo dục đạo đức làm người – Nhân, Lễ, Nghĩa, Trí, Tín – cho trẻ em miền núi và các em có hoàn cảnh khó khăn.</p>
+  </header>
+
+  <section id="about">
+    <h2>Về Chương Trình</h2>
+    <p style="text-align:center;">Chương trình nhằm khơi dậy lòng nhân ái, sự biết ơn và tinh thần sẻ chia trong cộng đồng. Mỗi hoạt động là một bài học sống động về yêu thương và nhân cách.</p>
+  </section>
+
+  <section id="photos">
+    <h2>Hình Ảnh Hoạt Động</h2>
+    <div class="slideshow-container">
+      <img class="slides active" src="IMG_2290.JPG" alt="Hoạt động buổi tối">
+      <img class="slides" src="IMG_2292.JPG" alt="Hoạt động dạy học">
+      <img class="slides" src="IMG_2373.JPG" alt="Các em học nấu ăn">
+      <img class="slides" src="IMG_2374.JPG" alt="Hoạt động nấu ăn cùng nhau">
+      <img class="slides" src="IMG_2375.JPG" alt="Buổi học nấu ăn vui vẻ">
+      <a class="prev" onclick="changeSlide(-1)">❮</a>
+      <a class="next" onclick="changeSlide(1)">❯</a>
+    </div>
+  </section>
+
+  <section id="register">
+    <h2>Đăng Ký Tham Gia</h2>
+    <p style="text-align:center;">Mời bạn điền thông tin tham gia chương trình qua biểu mẫu bên dưới:</p>
+    <iframe src="https://forms.gle/hWE4kQmSh4wvcz1VA=true" width="640" height="800">Đang tải…</iframe>
+  </section>
+
+  <footer id="contact">
+    <p>© 2025 Ngày Chủ Nhật Yêu Thương — Tô Thái Hoà</p>
+  </footer>
+
+  <script>
+    let slideIndex = 0;
+    const slides = document.getElementsByClassName('slides');
+    function showSlides() {
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].classList.remove('active');
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) {slideIndex = 1}
+      slides[slideIndex-1].classList.add('active');
+      setTimeout(showSlides, 4000);
+    }
+    function changeSlide(n) {
+      slideIndex += n - 1;
+      if (slideIndex >= slides.length) slideIndex = 0;
+      if (slideIndex < 0) slideIndex = slides.length - 1;
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].classList.remove('active');
+      }
+      slides[slideIndex].classList.add('active');
+    }
+    showSlides();
+  </script>
+</body>
+</html>
